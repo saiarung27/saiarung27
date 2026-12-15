@@ -9,7 +9,10 @@ An agent checks with Sealgraf before it buys. Purchases above your limit wait fo
 
 - Technical paper: "Approval You Can Verify" — [sealgraf-paper](https://github.com/saiarung27/sealgraf-paper)
 - IETF Internet-Draft: "Owner-Approved Agent Spending with Sealed Evidence" — [datatracker.ietf.org](https://datatracker.ietf.org/doc/html/draft-gunuganti-agent-approval-evidence-00)
-- Listed in the Claude Directory and the official MCP Registry
+- Listed in the [Claude Directory](https://claude.ai/directory/sealgraf), the official MCP Registry, and the [GitHub MCP Registry](https://github.com/mcp/com.sealgraf/sealgraf)
+- Also listed: [Glama](https://glama.ai/mcp/connectors/com.sealgraf/sealgraf) · [Grok Bot Directory](https://grok-bot.directory/apps/sealgraf) (community app)
+- Public MCP docs and config: [sealgraf](https://github.com/saiarung27/sealgraf) · [Mastra sample](https://github.com/saiarung27/sealgraf-mastra-sample)
+- [ChatGPT](https://sealgraf.com/integrations) plugin published
 
 ## Integrations — published and live
 
@@ -20,7 +23,14 @@ An agent checks with Sealgraf before it buys. Purchases above your limit wait fo
 - **Activepieces** — [@sealgraf/piece-sealgraf](https://www.npmjs.com/package/@sealgraf/piece-sealgraf) on npm
 - **n8n** — [n8n-nodes-sealgraf](https://www.npmjs.com/package/n8n-nodes-sealgraf) on npm
 - **Dify** — live on the [Dify Marketplace](https://marketplace.dify.ai/plugin/saiarung27/sealgraf), verified by Dify
-- **Make** — approved on Make (public listing rolling out)
+- **[Make](https://www.make.com/integrations/sealgraf)**: public listing
+- **[Zapier](https://zapier.com/apps/sealgraf/integrations)**: public listing, Beta
+
+## Tools I built
+
+- [oops-guard](https://github.com/saiarung27/oops-guard): undo for AI coding agents. Your agent deleted the wrong thing, type `oops`, files and database come back.
+- [ScopeDelta](https://github.com/saiarung27/scopedelta): see what an AI skill update adds before you trust it. Offline, with file and line evidence.
+- [peekleak](https://github.com/saiarung27/peekleak): see what an attacker can see from your app's web address.
 
 ## Background
 
@@ -29,8 +39,9 @@ An agent checks with Sealgraf before it buys. Purchases above your limit wait fo
 
 ## Selected public work
 
-- [sealgraf-paper](https://github.com/saiarung27/sealgraf-paper) — the Sealgraf technical paper (CC BY 4.0)
+- Sealgraf paper: [Approval You Can Verify](https://sealgraf.com/paper), [Zenodo DOI](https://doi.org/10.5281/zenodo.24207917) · [source](https://github.com/saiarung27/sealgraf-paper) (CC BY 4.0)
 - [reify](https://github.com/saiarung27/reify) — a model-portable cognitive substrate for AI
+- Math research: [Coordination shells in the 6H diamond-type net (OEIS A403066)](https://doi.org/10.5281/zenodo.25194452): AI-assisted Zenodo research note with Lean 4 formalization for James Baker's OEIS A403066 sequence; not peer reviewed, no OEIS acceptance or priority claim. [Source](https://github.com/saiarung27/oeis-a403066)
 - [saiarunglabs-site](https://github.com/saiarung27/saiarunglabs-site) — source of [saiarunglabs.com](https://saiarunglabs.com)
 
 ## Contact
