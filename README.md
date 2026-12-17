@@ -41,6 +41,8 @@ An agent checks with Sealgraf before it buys. Purchases above your limit wait fo
 
 - Sealgraf paper: [Approval You Can Verify](https://sealgraf.com/paper), [Zenodo DOI](https://doi.org/10.5281/zenodo.24207917) · [source](https://github.com/saiarung27/sealgraf-paper) (CC BY 4.0)
 - [reify](https://github.com/saiarung27/reify) — a model-portable cognitive substrate for AI
+- Math research: [A separation of linear and differential branch numbers](https://doi.org/10.5281/zenodo.25305131): maximum differential branch number from 4 to 14 bits is 9; maximum linear branch number in the reverse direction is 8. Answers Open Problem 1 of Canteaut and Rasoolzadeh, with Lean 4 formalization; open for independent review, priority unconfirmed. [Source](https://github.com/saiarung27/branch-number-separation)
+- Math research: [Systematic codes below the Griesmer bound at distance 9 and 10](https://doi.org/10.5281/zenodo.25254940): AI-assisted Zenodo research note, Lean 4 verified; priority uncleared. [Source](https://github.com/saiarung27/branch-number-4)
 - Math research: [Coordination shells in the 6H diamond-type net (OEIS A403066)](https://doi.org/10.5281/zenodo.25194452): AI-assisted Zenodo research note with Lean 4 formalization for James Baker's OEIS A403066 sequence; not peer reviewed, no OEIS acceptance or priority claim. [Source](https://github.com/saiarung27/oeis-a403066)
 - [saiarunglabs-site](https://github.com/saiarung27/saiarunglabs-site) — source of [saiarunglabs.com](https://saiarunglabs.com)
 
